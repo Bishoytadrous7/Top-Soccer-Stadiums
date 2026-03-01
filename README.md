@@ -34,9 +34,13 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-<img src='[Add your GIF link here]' title='Video Walkthrough' width='' alt='Video Walkthrough' />
-
-GIF created with [Kap](https://getkap.co/) (or your preferred screen capture tool)
+<div>
+    <a href="https://www.loom.com/share/079d889549c74acc8a15370973c1da7d">
+    </a>
+    <a href="https://www.loom.com/share/079d889549c74acc8a15370973c1da7d">
+      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/079d889549c74acc8a15370973c1da7d-a60f3ee965448d13-full-play.gif#t=0.1">
+    </a>
+  </div>
 
 ## Notes
 
