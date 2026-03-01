@@ -1,0 +1,53 @@
+:root {
+  --card-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  --radius: 1rem;
+}
+
+main.container {
+  padding: 2rem 1rem 3rem;
+}
+
+header p {
+  margin-bottom: 1.5rem;
+}
+
+.stadium-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.stadium-card {
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+}
+
+.stadium-card img,
+.detail-image {
+  width: 100%;
+  border-radius: 0.75rem;
+  object-fit: cover;
+}
+
+.stadium-card img {
+  height: 180px;
+}
+
+.detail-image {
+  max-height: 480px;
+  margin-bottom: 1rem;
+}
+
+dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1rem;
+}
+
+dt {
+  font-weight: 700;
+}
+
+.hidden {
+  display: none;
+}
